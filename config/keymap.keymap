@@ -334,7 +334,7 @@
         layer_6 {
             bindings = <
 &trans  &trans  &trans          &trans          &trans           &trans                  &trans  &trans    &trans    &trans    &trans   &trans
-&trans  &l6_exit_q  &trans          &msc SCRL_UP    &l6_exit_r           &l6_exit_t                  &l6_exit_y  &trans    &trans    &trans    &lt 3 P  &trans
+&trans  &l6_exit_q  &trans          &trans       &l6_exit_r           &l6_exit_t                  &l6_exit_y  &trans    &trans    &trans    &lt 3 P  &trans
 &trans  &trans  &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_RIGHT  &trans  &trans  &trans  &trans  &mkp MB1  &mkp MB2  &mkp MB3  &trans   &trans
 &trans  &trans  &trans          &trans          &trans           &trans  &trans  &trans  &trans  &mkp MB4  &trans    &mkp MB5  &trans   &trans
 &trans  &trans  &trans          &trans          &trans           &trans  &trans  &trans  &trans  &trans    &trans    &trans    &trans   &trans
@@ -659,7 +659,7 @@
         layers = <3>;
         input-processors =
             <&zip_xy_to_scroll_mapper>,
-            <&zip_scroll_scaler 3 4>,
+            <&zip_scroll_scaler 1 2>,
             <&zip_scroll_transform (INPUT_TRANSFORM_X_INVERT)>;
 
         process-next;
