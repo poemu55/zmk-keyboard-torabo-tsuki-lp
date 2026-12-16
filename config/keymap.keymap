@@ -275,28 +275,28 @@
 
         arrow_right_combo {
             bindings = <&kp RIGHT>;
-            key-positions = <33 34>;
+            key-positions = <16 17>;
             timeout-ms = <100>;
             layers = <0 6>;
         };
 
         arrow_left_combo {
             bindings = <&kp LEFT>;
-            key-positions = <34 35>;
+            key-positions = <17 18>;
             timeout-ms = <100>;
             layers = <0 6>;
         };
 
         arrow_up_combo {
             bindings = <&kp UP>;
-            key-positions = <19 20>;
+            key-positions = <6 7>;
             timeout-ms = <100>;
             layers = <0 6>;
         };
 
         arrow_down_combo {
             bindings = <&kp DOWN>;
-            key-positions = <47 63>;
+            key-positions = <28 42>;
             timeout-ms = <100>;
             layers = <0 6>;
         };
