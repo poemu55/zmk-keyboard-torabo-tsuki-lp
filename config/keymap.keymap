@@ -273,15 +273,15 @@
             timeout-ms = <450>;
         };
 
-        arrow_right_combo {
-            bindings = <&kp RIGHT>;
+        arrow_left_combo {
+            bindings = <&kp LEFT>;
             key-positions = <16 17>;
             timeout-ms = <100>;
             layers = <0 6>;
         };
 
-        arrow_left_combo {
-            bindings = <&kp LEFT>;
+        arrow_right_combo {
+            bindings = <&kp RIGHT>;
             key-positions = <17 18>;
             timeout-ms = <100>;
             layers = <0 6>;
@@ -296,7 +296,7 @@
 
         arrow_down_combo {
             bindings = <&kp DOWN>;
-            key-positions = <28 42>;
+            key-positions = <28 29>;
             timeout-ms = <100>;
             layers = <0 6>;
         };
