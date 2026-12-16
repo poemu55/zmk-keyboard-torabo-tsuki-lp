@@ -46,7 +46,7 @@
                 <&mo 1>,
                 <&macro_pause_for_release>,
                 <&macro_release>,
-                <&kp LALT &mo 1>;
+                <&kp LALT &kp LALT &kp LALT &kp LALT &kp LALT &kp LALT &kp LALT &kp LALT &kp LALT &kp LALT &kp LALT &kp LALT &kp LALT &kp LALT &kp LALT &kp LALT &kp LALT &kp LALT &kp LALT &kp LALT &mo 1>;
         };
 
         o_tab_hold: o_tab_hold {
@@ -276,29 +276,29 @@
         arrow_right_combo {
             bindings = <&kp RIGHT>;
             key-positions = <33 34>;
-            timeout-ms = <40>;
-            layers = <0>;
+            timeout-ms = <50>;
+            layers = <0 6>;
         };
 
         arrow_left_combo {
             bindings = <&kp LEFT>;
             key-positions = <34 35>;
-            timeout-ms = <40>;
-            layers = <0>;
+            timeout-ms = <50>;
+            layers = <0 6>;
         };
 
         arrow_up_combo {
             bindings = <&kp UP>;
             key-positions = <19 20>;
-            timeout-ms = <40>;
-            layers = <0>;
+            timeout-ms = <50>;
+            layers = <0 6>;
         };
 
         arrow_down_combo {
             bindings = <&kp DOWN>;
             key-positions = <47 63>;
-            timeout-ms = <40>;
-            layers = <0>;
+            timeout-ms = <50>;
+            layers = <0 6>;
         };
 
     };
