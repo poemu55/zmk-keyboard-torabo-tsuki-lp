@@ -180,7 +180,7 @@
         o_tab_lt: o_tab_lt {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
-            flavor = "hold-preferred";
+            flavor = "balanced";
             tapping-term-ms = <200>;
             hold-while-undecided;
             hold-while-undecided-linger;
@@ -190,7 +190,7 @@
         u_desktop_lt: u_desktop_lt {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
-            flavor = "hold-preferred";
+            flavor = "balanced";
             tapping-term-ms = <200>;
             hold-while-undecided;
             hold-while-undecided-linger;
@@ -200,7 +200,7 @@
         i_focus_lt: i_focus_lt {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
-            flavor = "hold-preferred";
+            flavor = "balanced";
             tapping-term-ms = <200>;
             hold-while-undecided;
             hold-while-undecided-linger;
@@ -210,7 +210,7 @@
         r_utility_lt: r_utility_lt {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
-            flavor = "hold-preferred";
+            flavor = "balanced";
             tapping-term-ms = <200>;
             hold-while-undecided;
             hold-while-undecided-linger;
@@ -220,7 +220,7 @@
         e_clipboard_lt: e_clipboard_lt {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
-            flavor = "hold-preferred";
+            flavor = "balanced";
             tapping-term-ms = <200>;
             hold-while-undecided;
             hold-while-undecided-linger;
@@ -230,7 +230,7 @@
         w_window_lt: w_window_lt {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
-            flavor = "hold-preferred";
+            flavor = "balanced";
             tapping-term-ms = <200>;
             hold-while-undecided;
             hold-while-undecided-linger;
