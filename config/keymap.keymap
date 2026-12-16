@@ -276,28 +276,28 @@
         arrow_right_combo {
             bindings = <&kp RIGHT>;
             key-positions = <33 34>;
-            timeout-ms = <50>;
+            timeout-ms = <100>;
             layers = <0 6>;
         };
 
         arrow_left_combo {
             bindings = <&kp LEFT>;
             key-positions = <34 35>;
-            timeout-ms = <50>;
+            timeout-ms = <100>;
             layers = <0 6>;
         };
 
         arrow_up_combo {
             bindings = <&kp UP>;
             key-positions = <19 20>;
-            timeout-ms = <50>;
+            timeout-ms = <100>;
             layers = <0 6>;
         };
 
         arrow_down_combo {
             bindings = <&kp DOWN>;
             key-positions = <47 63>;
-            timeout-ms = <50>;
+            timeout-ms = <100>;
             layers = <0 6>;
         };
 
@@ -319,8 +319,8 @@
         layer_1 {
             bindings = <
 &trans  &trans            &trans              &trans              &trans         &trans                                  &trans              &trans            &trans              &trans           &trans    &trans
-&trans  &kp LC(NUMBER_1)  &alt_tab_tap       &kp LG(UP_ARROW)    &none          &kp LC(LA(V))                           &kp PAGE_UP         &none             &kp UP_ARROW        &none            &kp HOME  &trans
-&trans  &kp LC(PLUS)      &kp LG(LEFT_ARROW)  &kp LG(DOWN_ARROW)  &kp LG(RIGHT)  &kp LC(LA(TAB))  &trans         &trans  &kp PAGE_DOWN       &kp LEFT_ARROW    &kp DOWN_ARROW      &kp RIGHT_ARROW  &kp END   &trans
+&trans  &kp LC(NUMBER_1)  &kp LC(LA(TAB))   &kp LG(UP_ARROW)    &none          &kp LC(LA(V))                           &kp PAGE_UP         &none             &kp UP_ARROW        &none            &kp HOME  &trans
+&trans  &kp LC(PLUS)      &kp LG(LEFT_ARROW)  &kp LG(DOWN_ARROW)  &kp LG(RIGHT)  &alt_tab_tap      &trans         &trans  &kp PAGE_DOWN       &kp LEFT_ARROW    &kp DOWN_ARROW      &kp RIGHT_ARROW  &kp END   &trans
 &trans  &kp LC(MINUS)     &none               &none               &kp LC(LA(T))  &kp LC(LA(P))    &kp LG(LS(S))  &trans  &kp RC(LEFT_ARROW)  &kp RC(UP_ARROW)  &kp RC(DOWN_ARROW)  &kp RC(RIGHT)    &none     &trans
 &trans  &trans            &trans              &trans              &trans         &trans           &trans         &kp BACKSPACE  &trans              &trans            &trans              &trans           &trans    &trans
             >;
